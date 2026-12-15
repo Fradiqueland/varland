@@ -1,40 +1,75 @@
-# VARland 2.13.0
+![VARland · 3D offside analysis for Windows, macOS and Linux. The demo highlights the attacker’s foot beyond the red wall.](docs/images/varland-en.jpg)
 
-Free desktop app for reviewing football offside positions. Analyse video locally, step through frames and compare a play with a 3D reconstruction. The app starts in English. Choose **Menu → Language** to switch languages.
+**English** · [Português](docs/pt-PT.md) &nbsp; · &nbsp; [Downloads](#downloads) · [3D demo](#3d-demo) · [Quick start](#quick-start)
 
-Aplicação gratuita para analisar posições de fora de jogo no computador. O vídeo fica no teu dispositivo. Para mudar do inglês para português, escolhe **Menu → Language → Português**.
+Pause at the pass, step through the video frame by frame and rotate the 3D view to see which part of the attacker crosses the line. **Your video stays on your computer.**
 
 ## Downloads
 
-| System · Sistema | ZIP | Contents · Conteúdo |
-|---|---|---|
-| Windows 10 / 11 | [VARland-Windows.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows.zip) | Installer · Instalador x64, ARM64 e x86 |
-| Windows Portable | [VARland-Windows-Portable.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows-Portable.zip) | No installation · Sem instalação |
-| Mac Universal | [VARland-Mac-Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Mac-Universal.zip) | Apple Silicon + Intel, macOS 11+ |
-| Linux | [VARland-Linux.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Linux.zip) | Debian / Ubuntu (.deb) + .tar.gz |
-| Universal | [VARland-Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Universal.zip) | Windows + macOS + Linux |
-| PDF × 10 | [VARland-Tutorial.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip) | English · Português · Español · Français · हिन्दी · العربية · 中文 · বাংলা · Русский · Bahasa Indonesia |
+Choose one ZIP and extract it completely. **Windows Portable** runs without installation.
 
-[SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/SHA256SUMS.txt) · [Latest downloads / Últimos pacotes](https://github.com/Fradiqueland/varland#downloads)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows.zip"><img src="docs/buttons/windows-en.svg" width="244" alt="Download Windows · Installer (ZIP)"></a>
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows-Portable.zip"><img src="docs/buttons/portable-en.svg" width="244" alt="Download Portable · Windows · No install (ZIP)"></a>
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Mac-Universal.zip"><img src="docs/buttons/mac.svg" width="244" alt="Download Mac Universal · Intel + Apple silicon (ZIP)"></a>
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Linux.zip"><img src="docs/buttons/linux.svg" width="244" alt="Download Linux · DEB + TAR.GZ (ZIP)"></a>
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Universal.zip"><img src="docs/buttons/universal-en.svg" width="244" alt="Download Universal · All platforms (ZIP)"></a>
+  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip"><img src="docs/buttons/tutorial-en.svg" width="244" alt="Download PDF guides · 10 languages (ZIP)"></a>
+</p>
 
-## Getting started
+[VARland 2.13.0](https://github.com/Fradiqueland/varland/releases/tag/v2.13.0) · [SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/SHA256SUMS.txt) · [All releases](https://github.com/Fradiqueland/varland/releases)
 
-1. Download one ZIP for your computer and extract it completely. The tutorial is a separate ZIP with ten illustrated PDF guides.
-2. On Windows x64, run the x64 installer. Use Setup for ARM64 and 32-bit Windows. The installer is in Portuguese. On Mac, move VARland.app into Applications. On Linux, install the Debian package or extract the tar archive and run `./VARland`.
-3. Open **Automatic → Open video** and choose a clip of up to one minute. Check the suggested contact frame and review the 3D view if available. Use **Simple** for manual marking.
-4. Save your work before updating. The app checks GitHub and npm at startup. Disable this in **Menu → Automatic checks**. Video analysis works offline. The internal update replaces the app in the current browser profile. Clearing browser data restores the installed version. Download a new ZIP to update launchers or change computers.
+<details>
+<summary>Which ZIP should I choose?</summary>
 
-The app uses an up-to-date local browser. Video support depends on the system and codecs. The executables have no publisher signature and the Mac app is not notarized. If a launcher is blocked, keep security protections on and open the extracted local `VARland.html` from the portable, Mac, Linux or Universal package. This independent experimental tool is not a certified officiating system.
+- **Windows 10 or 11** — Run the x64 installer on a standard PC. For ARM64 or 32-bit Windows, run Setup. The installation wizard is in Portuguese. The app starts in English.
+- **Portable** — Open `VARland.exe` on x64, `VARland-ARM64.exe` on ARM64 or `VARland-x86.exe` on 32-bit Windows.
+- **Mac** — Move `VARland.app` to Applications on macOS 11 or later.
+- **Linux** — Install the Debian package on Debian or Ubuntu. On other distributions, extract the tar archive and run `./VARland` from its folder.
+- **Universal** — Keep the launchers for all three systems together on a USB drive.
 
-## Primeiros passos
+**[PDF guides](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip)** · English · Português · Español · Français · हिन्दी · العربية · 中文 · বাংলা · Русский · Bahasa Indonesia
 
-1. Descarrega um ZIP para o teu sistema e extrai todos os ficheiros. O tutorial é um ZIP separado com dez guias ilustrados.
-2. No Windows x64 usa o instalador x64. Para ARM64 ou 32 bits usa Setup. No Mac move VARland.app para Aplicações. No Linux instala o pacote Debian ou extrai o arquivo tar e executa `./VARland`.
-3. Escolhe **Automático → Abrir vídeo** e seleciona um excerto de até um minuto. Confirma o toque na bola e revê a vista 3D quando disponível. Usa **Simples** para marcar manualmente.
-4. Guarda o trabalho antes de atualizar. Ao abrir, o programa consulta o GitHub e o npm. Podes desligar **Menu → Verificação automática**. Os vídeos são analisados localmente e a análise funciona sem internet. As bibliotecas são atualizadas com uma versão compatível da aplicação. A atualização interna fica no perfil do navegador. Limpar os dados do navegador repõe a versão instalada. Descarrega o ZIP mais recente para atualizar os lançadores ou mudar de computador.
+</details>
 
-O VARland usa um navegador local atualizado. A reprodução e a exportação dependem do sistema e dos codecs. Os executáveis não têm assinatura digital de editor. A aplicação para Mac não foi autenticada pela Apple. Se o sistema bloquear a abertura, mantém as proteções ativas e abre o ficheiro local `VARland.html` extraído do pacote portátil, Mac, Linux ou Universal.
+## 3D demo
 
-Uma posição de fora de jogo só constitui infração nas situações previstas na [Lei 11](https://www.theifab.com/laws/latest/offside/). Imagens tapadas, ângulos insuficientes ou dúvidas sobre o contacto podem tornar a medição inconclusiva. O VARland é uma ferramenta experimental independente, sem certificação da FIFA ou da UEFA.
+Move the attacker in the built-in demo. Watch the foot in the white circle as the wall changes from green to red.
 
-[Antonio Fradique](https://AntonioFradique.net)
+| Onside | Offside position |
+|:---:|:---:|
+| ![Onside · The foot stays behind the line](docs/images/onside-en.jpg) | ![Offside position · The foot crosses the line](docs/images/offside-en.jpg) |
+
+<details>
+<summary><strong>▶ Watch the camera rotate around the play</strong></summary>
+
+The camera pauses for five seconds at the line. The pass is frozen so you can inspect the same instant from both sides.
+
+![Animated 3D demo showing the foot crossing the wall](docs/images/rotation.webp)
+
+</details>
+
+## Quick start
+
+1. **Open a clip.** Choose **Automatic → Open video** and select up to 60 seconds of footage. Keep the pass, attacker, defenders and pitch markings in view.
+2. **Check the touch.** Review the suggested frame and the ones on either side. Use **Simple** to mark the scene yourself.
+3. **Inspect the line.** When a 3D view is available, drag to rotate and zoom in on the highlighted area. Save the image or report before changing clips.
+
+Change languages in **Menu → Language**.
+
+![VARland desktop with camera controls, a 3D wall and a side view of the attacker’s foot](docs/images/desktop-en.jpg)
+
+An offside position alone does not establish an offence. Check involvement in play under [Law 11](https://www.theifab.com/laws/latest/offside/). Occlusion, perspective or an uncertain touch can make the result inconclusive. VARland is an independent experimental tool without FIFA or UEFA certification.
+
+<details>
+<summary>Compatibility, privacy and updates</summary>
+
+VARland uses an up-to-date local browser. Video playback and export depend on the system and codecs. The executables have no publisher signature and the Mac app is not notarized. If a launcher is blocked, keep security protections on and open the extracted local `VARland.html` in the portable, Mac, Linux or Universal folder.
+
+Analysis works offline. At startup VARland checks GitHub and npm for updates. To turn this off, clear **Menu → Automatic checks**. Save your work before updating. Compatible libraries ship with the app. Internal updates stay in the current browser profile. Clearing browser data restores the installed version. Download a fresh ZIP for new launchers or another computer.
+
+</details>
+
+---
+
+Created by **[Antonio Fradique](https://AntonioFradique.net)**

@@ -8,6 +8,9 @@
 
 Arrêtez la vidéo au moment de la passe, avancez image par image et faites pivoter la scène en 3D pour voir quelle partie du corps de l’attaquant dépasse la ligne. **La vidéo reste sur votre ordinateur.**
 
+**▶ VARland en 30 secondes** · [Paysage 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [Portrait 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+Audio et sous-titres en anglais · MP4
+
 <a name="downloads"></a>
 
 ## Téléchargements

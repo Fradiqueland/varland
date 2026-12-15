@@ -8,6 +8,9 @@
 
 Остановите видео в момент передачи, просмотрите эпизод по кадрам и поверните сцену в 3D. Вы увидите, какая часть тела нападающего пересекает линию. **Видео остаётся на вашем компьютере.**
 
+**▶ VARland за 30 секунд** · [Горизонтальное видео 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [Вертикальное видео 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+Озвучка и субтитры на английском · MP4
+
 <a name="downloads"></a>
 
 ## Скачать

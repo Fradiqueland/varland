@@ -8,6 +8,9 @@
 
 Jeda video saat umpan diberikan, periksa bingkai satu per satu, lalu putar tampilan 3D untuk melihat bagian tubuh penyerang yang melewati garis. **Video tetap di komputer Anda.**
 
+**▶ VARland dalam 30 detik** · [Horizontal 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [Vertikal 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+Audio dan takarir bahasa Inggris · MP4
+
 <a name="downloads"></a>
 
 ## Unduhan

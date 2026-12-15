@@ -10,6 +10,9 @@
 
 أوقف الفيديو عند التمريرة، وتنقّل إطارًا بإطار، ثم أدر المشهد ثلاثي الأبعاد لترى أي جزء من جسم المهاجم تجاوز الخط. **يبقى الفيديو على جهازك.**
 
+**▶ تعرّف على VARland في ٣٠ ثانية** · [أفقي 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [عمودي 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+الصوت والترجمة بالإنجليزية · MP4
+
 <a name="downloads"></a>
 
 ## التنزيلات

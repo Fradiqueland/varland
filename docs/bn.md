@@ -8,6 +8,9 @@
 
 পাস দেওয়ার মুহূর্তে ভিডিও থামান। একবারে এক ফ্রেম এগিয়ে ৩ডি দৃশ্য ঘুরিয়ে দেখুন আক্রমণকারীর শরীরের কোন অংশ রেখা পেরিয়েছে। **ভিডিও আপনার কম্পিউটারেই থাকে।**
 
+**▶ ৩০ সেকেন্ডে VARland** · [অনুভূমিক 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [উল্লম্ব 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+ইংরেজি অডিও ও সাবটাইটেল · MP4
+
 <a name="downloads"></a>
 
 ## ডাউনলোড

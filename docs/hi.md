@@ -8,6 +8,9 @@
 
 पास देते समय वीडियो रोकें, एक बार में एक फ़्रेम आगे बढ़ाएँ और 3D दृश्य घुमाकर देखें कि हमलावर के शरीर का कौन सा हिस्सा रेखा के पार है। **वीडियो आपके कंप्यूटर पर ही रहता है।**
 
+**▶ 30 सेकंड में VARland** · [क्षैतिज 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [लंबवत 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+अंग्रेज़ी में ऑडियो और उपशीर्षक · MP4
+
 <a name="downloads"></a>
 
 ## डाउनलोड

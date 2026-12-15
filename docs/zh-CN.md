@@ -8,6 +8,9 @@
 
 在传球瞬间暂停，逐帧查看视频，再旋转 3D 视图，观察进攻球员的哪个身体部位越过了界线。**视频始终保存在本机。**
 
+**▶ 30 秒了解 VARland** · [横屏 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [竖屏 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+英语配音和英文字幕 · MP4
+
 <a name="downloads"></a>
 
 ## 下载

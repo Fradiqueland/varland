@@ -8,6 +8,9 @@
 
 Pause at the pass, step through the video frame by frame and rotate the 3D view to see which part of the attacker crosses the line. **Your video stays on your computer.**
 
+**▶ VARland in 30 seconds** · [Landscape 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [Portrait 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+English audio and subtitles · MP4
+
 ## Downloads
 
 Choose one ZIP and extract it completely. **Windows Portable** runs without installation.

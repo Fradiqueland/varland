@@ -8,6 +8,9 @@
 
 Pausa el vídeo en el momento del pase, avanza fotograma a fotograma y gira la vista 3D para ver qué parte del cuerpo del atacante cruza la línea. **El vídeo se queda en tu ordenador.**
 
+**▶ VARland en 30 segundos** · [Horizontal 16:9](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-16x9-EN.mp4) · [Vertical 9:16](https://raw.githubusercontent.com/Fradiqueland/varland/main/videos/VARland-2.13.0-9x16-EN.mp4)<br>
+Audio y subtítulos en inglés · MP4
+
 <a name="downloads"></a>
 
 ## Descargas

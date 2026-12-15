@@ -1,0 +1,9 @@
+{
+  "version": "2.13.0",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.4.0",
+    "mediabunny": "1.66.8"
+  },
+  "zipSha256": "753fd6d33feeceb77d9d3d36782346bbc251d69a680fa4ca9bf784a350822390",
+  "htmlSha256": "4b9fd1736ea7fc9f3542c10bea4911c92c210ff87a53069c404d67c728e6a5d7"
+}

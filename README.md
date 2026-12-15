@@ -1,38 +1,40 @@
-# VARland
+# VARland 2.13.0
 
-Ferramenta gratuita para rever lances de fora de jogo no computador. Permite avançar fotograma a fotograma, ampliar o toque na bola e explorar a posição dos jogadores em 3D.
+Free desktop app for reviewing football offside positions. Analyse video locally, step through frames and compare a play with a 3D reconstruction. The app starts in English. Choose **Menu → Language** to switch languages.
 
-## Descarregar o VARland 2.12.0
+Aplicação gratuita para analisar posições de fora de jogo no computador. O vídeo fica no teu dispositivo. Para mudar do inglês para português, escolhe **Menu → Language → Português**.
 
-Escolhe o teu sistema e clica no nome do ficheiro. Todos os pacotes incluem a análise manual e automática.
+## Downloads
 
-| Sistema | Descarregar |
-| --- | --- |
-| Windows 10 ou 11 em PC x64 | [Windows-x64.exe](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Windows-x64.exe) |
-| Windows em ARM64 ou de 32 bits | [Windows-Setup.exe](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Windows-Setup.exe) com seleção automática da arquitetura |
-| Windows sem instalação ou para uma pen USB | [Windows-Portatil.zip](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Windows-Portatil.zip) |
-| Mac com Apple Silicon ou Intel | [macOS-Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-macOS-Universal.zip) |
-| Debian, Ubuntu e derivados | [Linux.deb](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Linux.deb) |
-| Outras distribuições Linux com ambiente gráfico | [Linux.tar.gz](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Linux.tar.gz) |
-| Vários computadores com sistemas diferentes | [Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/VARland-2.12.0-Universal.zip) |
+| System · Sistema | ZIP | Contents · Conteúdo |
+|---|---|---|
+| Windows 10 / 11 | [VARland-Windows.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows.zip) | Installer · Instalador x64, ARM64 e x86 |
+| Windows Portable | [VARland-Windows-Portable.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows-Portable.zip) | No installation · Sem instalação |
+| Mac Universal | [VARland-Mac-Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Mac-Universal.zip) | Apple Silicon + Intel, macOS 11+ |
+| Linux | [VARland-Linux.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Linux.zip) | Debian / Ubuntu (.deb) + .tar.gz |
+| Universal | [VARland-Universal.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Universal.zip) | Windows + macOS + Linux |
+| PDF × 10 | [VARland-Tutorial.zip](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip) | English · Português · Español · Français · हिन्दी · العربية · 中文 · বাংলা · Русский · Bahasa Indonesia |
 
-Se for um arquivo, extrai a pasta completa antes de o abrir. O pacote universal reúne os lançadores para os três sistemas.
+[SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/SHA256SUMS.txt) · [Latest downloads / Últimos pacotes](https://github.com/Fradiqueland/varland#downloads)
+
+## Getting started
+
+1. Download one ZIP for your computer and extract it completely. The tutorial is a separate ZIP with ten illustrated PDF guides.
+2. On Windows x64, run the x64 installer. Use Setup for ARM64 and 32-bit Windows. The installer is in Portuguese. On Mac, move VARland.app into Applications. On Linux, install the Debian package or extract the tar archive and run `./VARland`.
+3. Open **Automatic → Open video** and choose a clip of up to one minute. Check the suggested contact frame and review the 3D view if available. Use **Simple** for manual marking.
+4. Save your work before updating. The app checks GitHub and npm at startup. Disable this in **Menu → Automatic checks**. Video analysis works offline. The internal update replaces the app in the current browser profile. Clearing browser data restores the installed version. Download a new ZIP to update launchers or change computers.
+
+The app uses an up-to-date local browser. Video support depends on the system and codecs. The executables have no publisher signature and the Mac app is not notarized. If a launcher is blocked, keep security protections on and open the extracted local `VARland.html` from the portable, Mac, Linux or Universal package. This independent experimental tool is not a certified officiating system.
 
 ## Primeiros passos
 
-1. Abre o VARland. Escolhe **Automático** e depois **Abrir vídeo**.
-2. Escolhe um excerto de até um minuto onde se vejam o passe, a defesa e as marcações do relvado.
-3. Revê a imagem sugerida. Usa a lupa para inspecionar o toque e roda a vista 3D quando estiver disponível.
-4. Guarda o resultado antes de mudar de modo. Os modos **Simples** e **Avançado** permitem rever o lance manualmente.
+1. Descarrega um ZIP para o teu sistema e extrai todos os ficheiros. O tutorial é um ZIP separado com dez guias ilustrados.
+2. No Windows x64 usa o instalador x64. Para ARM64 ou 32 bits usa Setup. No Mac move VARland.app para Aplicações. No Linux instala o pacote Debian ou extrai o arquivo tar e executa `./VARland`.
+3. Escolhe **Automático → Abrir vídeo** e seleciona um excerto de até um minuto. Confirma o toque na bola e revê a vista 3D quando disponível. Usa **Simples** para marcar manualmente.
+4. Guarda o trabalho antes de atualizar. Ao abrir, o programa consulta o GitHub e o npm. Podes desligar **Menu → Verificação automática**. Os vídeos são analisados localmente e a análise funciona sem internet. As bibliotecas são atualizadas com uma versão compatível da aplicação. A atualização interna fica no perfil do navegador. Limpar os dados do navegador repõe a versão instalada. Descarrega o ZIP mais recente para atualizar os lançadores ou mudar de computador.
 
-## Privacidade e compatibilidade
-
-O vídeo e os modelos de análise são processados localmente. Não é preciso criar uma conta nem enviar a gravação para um servidor. O programa usa um navegador atualizado como janela local. O suporte de vídeo e de exportação depende dos codecs e do sistema.
-
-Os executáveis não têm assinatura digital de editor. A aplicação para Mac requer macOS 11 ou posterior e não foi autenticada pela Apple. Se o sistema bloquear a abertura, mantém as proteções ativas e usa o ficheiro local `VARland.html` da pasta extraída. Podes [verificar as somas SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/b4644a68bbc479ffcd623deb87fe57b1a7b2d306/pacotes/SHA256SUMS.txt) antes de abrir o pacote.
-
-## Limites da análise
+O VARland usa um navegador local atualizado. A reprodução e a exportação dependem do sistema e dos codecs. Os executáveis não têm assinatura digital de editor. A aplicação para Mac não foi autenticada pela Apple. Se o sistema bloquear a abertura, mantém as proteções ativas e abre o ficheiro local `VARland.html` extraído do pacote portátil, Mac, Linux ou Universal.
 
 Uma posição de fora de jogo só constitui infração nas situações previstas na [Lei 11](https://www.theifab.com/laws/latest/offside/). Imagens tapadas, ângulos insuficientes ou dúvidas sobre o contacto podem tornar a medição inconclusiva. O VARland é uma ferramenta experimental independente, sem certificação da FIFA ou da UEFA.
 
-Os pacotes incluem o guia em português e os avisos de licença dos componentes de terceiros.
+[Antonio Fradique](https://AntonioFradique.net)

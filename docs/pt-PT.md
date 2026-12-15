@@ -1,6 +1,10 @@
+<p align="center" dir="ltr">
+  🌐 &nbsp; <a href="../README.md">English</a> · <strong>Português</strong> · <a href="es.md">Español</a> · <a href="fr.md">Français</a> · <a href="hi.md">हिन्दी</a> · <a href="ar.md">العربية</a> · <a href="zh-CN.md">简体中文</a> · <a href="bn.md">বাংলা</a> · <a href="ru.md">Русский</a> · <a href="id.md">Bahasa&nbsp;Indonesia</a>
+</p>
+
 ![VARland · Análise de fora de jogo em 3D para Windows, macOS e Linux. A demonstração destaca o pé do atacante para lá do muro vermelho.](images/varland-pt.jpg)
 
-[English](../README.md) · **Português** &nbsp; · &nbsp; [Downloads](#downloads) · [Demo 3D](#demo-3d) · [Primeiros passos](#primeiros-passos)
+[Downloads](#downloads) · [Demo 3D](#demo-3d) · [Primeiros passos](#primeiros-passos)
 
 Para o vídeo no momento do passe, avança fotograma a fotograma e roda a vista 3D para ver que parte do corpo do atacante ultrapassa a linha. **O vídeo fica no teu computador.**
 
@@ -45,7 +49,7 @@ Move o atacante na demonstração da aplicação. Repara no pé dentro do círcu
 
 A câmara para durante cinco segundos junto à linha. O lance fica parado no instante do passe para poderes observá-lo dos dois lados.
 
-![Demonstração 3D animada do pé a atravessar o muro](images/rotation.webp)
+![Demonstração 3D animada do pé a atravessar o muro](images/rotation-pt.webp)
 
 </details>
 

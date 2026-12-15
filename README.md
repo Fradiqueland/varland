@@ -1,6 +1,10 @@
+<p align="center" dir="ltr">
+  🌐 &nbsp; <strong>English</strong> · <a href="docs/pt-PT.md">Português</a> · <a href="docs/es.md">Español</a> · <a href="docs/fr.md">Français</a> · <a href="docs/hi.md">हिन्दी</a> · <a href="docs/ar.md">العربية</a> · <a href="docs/zh-CN.md">简体中文</a> · <a href="docs/bn.md">বাংলা</a> · <a href="docs/ru.md">Русский</a> · <a href="docs/id.md">Bahasa&nbsp;Indonesia</a>
+</p>
+
 ![VARland · 3D offside analysis for Windows, macOS and Linux. The demo highlights the attacker’s foot beyond the red wall.](docs/images/varland-en.jpg)
 
-**English** · [Português](docs/pt-PT.md) &nbsp; · &nbsp; [Downloads](#downloads) · [3D demo](#3d-demo) · [Quick start](#quick-start)
+[Downloads](#downloads) · [3D demo](#3d-demo) · [Quick start](#quick-start)
 
 Pause at the pass, step through the video frame by frame and rotate the 3D view to see which part of the attacker crosses the line. **Your video stays on your computer.**
 

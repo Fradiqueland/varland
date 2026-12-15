@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="72" viewBox="0 0 244 72" role="img">
+  <title>डाउनलोड करें · Windows · इंस्टॉलर (ZIP)</title>
+  <rect x=".5" y=".5" width="243" height="71" rx="11" fill="#121d2b" stroke="#394a59"/>
+  <g transform="translate(15 23) scale(1.05)" color="#bafa68" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h9v9H2zm11 0h9v9h-9zM2 14h9v9H2zm11 0h9v9h-9z" fill="currentColor" stroke="none"/></g>
+  <g font-family="Arial, Helvetica, Noto Sans, sans-serif">
+    <text x="54" y="32" fill="#ffffff" font-size="17" font-weight="700">Windows</text>
+    <text x="54" y="51" fill="#c6d6e5" font-size="12">इंस्टॉलर</text>
+  </g>
+  <circle cx="216" cy="36" r="15" fill="#bbfa65"/>
+  <path d="M216 28v11m-5-5 5 5 5-5m-11 9h12" stroke="#101c23" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

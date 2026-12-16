@@ -18,13 +18,27 @@ Audio y subtítulos en inglés · MP4
 Elige un ZIP y extrae todos los archivos. **Windows portátil** funciona sin instalación.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows.zip"><img src="buttons/windows-es.svg" width="244" alt="Descargar · Windows · Instalador (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows-Portable.zip"><img src="buttons/portable-es.svg" width="244" alt="Descargar · Portátil · Windows · Sin instalar (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Mac-Universal.zip"><img src="buttons/mac.svg" width="244" alt="Descargar · Mac Universal · Intel + Apple silicon (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Linux.zip"><img src="buttons/linux.svg" width="244" alt="Descargar · Linux · DEB + TAR.GZ (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Universal.zip"><img src="buttons/universal-es.svg" width="244" alt="Descargar · Universal · Todos los sistemas (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip"><img src="buttons/tutorial-es.svg" width="244" alt="Descargar · Guías en PDF · 10 idiomas (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows.zip"><img src="buttons/windows-es.svg" width="244" alt="Descargar · Windows · Instalador (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows-Portable.zip"><img src="buttons/portable-es.svg" width="244" alt="Descargar · Portátil · Windows · Sin instalar (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Mac-Universal.zip"><img src="buttons/mac.svg" width="244" alt="Descargar · Mac Universal · Intel + Apple silicon (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Linux.zip"><img src="buttons/linux.svg" width="244" alt="Descargar · Linux · DEB + TAR.GZ (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Universal.zip"><img src="buttons/universal-es.svg" width="244" alt="Descargar · Universal · Todos los sistemas (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip"><img src="buttons/tutorial-es.svg" width="244" alt="Descargar · Guías en PDF · 10 idiomas (ZIP)"></a>
 </p>
+
+**Descargas de todas las versiones**
+
+<p align="center" dir="ltr">
+  <a href="https://github.com/Fradiqueland/varland/releases"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/total?displayAssetName=false&amp;label=%CE%A3%20ZIP&amp;labelColor=132231&amp;color=bef264&amp;style=flat" alt="Descargas de todas las versiones · Σ ZIP"></a><br>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Windows.zip?displayAssetName=false&amp;label=Windows&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="Descargas de todas las versiones · Windows"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows-Portable.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Windows-Portable.zip?displayAssetName=false&amp;label=Windows%20Portable&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="Descargas de todas las versiones · Windows Portable"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Mac-Universal.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Mac-Universal.zip?displayAssetName=false&amp;label=Mac%20Universal&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="Descargas de todas las versiones · Mac Universal"></a><br>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Linux.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Linux.zip?displayAssetName=false&amp;label=Linux&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="Descargas de todas las versiones · Linux"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Universal.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Universal.zip?displayAssetName=false&amp;label=Universal&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="Descargas de todas las versiones · Universal"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Tutorial.zip?displayAssetName=false&amp;label=PDF&amp;labelColor=132231&amp;color=60d5ef&amp;style=flat" alt="Descargas de todas las versiones · PDF"></a>
+</p>
+
+GitHub cuenta las descargas de los archivos adjuntos a cada versión, incluidas las guías en PDF. Los contadores pueden tardar unos minutos en actualizarse.
 
 [VARland 2.13.0](https://github.com/Fradiqueland/varland/releases/tag/v2.13.0) · [SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/SHA256SUMS.txt) · [Todas las versiones](https://github.com/Fradiqueland/varland/releases)
 
@@ -37,7 +51,7 @@ Elige un ZIP y extrae todos los archivos. **Windows portátil** funciona sin ins
 - **Linux** — En Debian o Ubuntu, instala el paquete Debian. En otras distribuciones, extrae el archivo tar y ejecuta `./VARland` en su carpeta.
 - **Universal** — Lleva los lanzadores de los tres sistemas en una sola memoria USB.
 
-**[Guías en PDF](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip)** · Español · `VARland-Tutorial-es.pdf`
+**[Guías en PDF](https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip)** · Español · `VARland-Tutorial-es.pdf`
 
 </details>
 

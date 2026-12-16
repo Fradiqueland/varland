@@ -20,13 +20,27 @@
 اختر ملف ZIP واحدًا وفك ضغطه بالكامل. تعمل **نسخة Windows المحمولة** دون تثبيت.
 
 <p align="center" dir="ltr">
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows.zip"><img src="buttons/windows-ar.svg" width="244" alt="تنزيل · Windows · برنامج التثبيت (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Windows-Portable.zip"><img src="buttons/portable-ar.svg" width="244" alt="تنزيل · نسخة محمولة · Windows · دون تثبيت (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Mac-Universal.zip"><img src="buttons/mac.svg" width="244" alt="تنزيل · Mac Universal · Intel + Apple silicon (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Linux.zip"><img src="buttons/linux.svg" width="244" alt="تنزيل · Linux · DEB + TAR.GZ (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Universal.zip"><img src="buttons/universal-ar.svg" width="244" alt="تنزيل · نسخة شاملة · كل الأنظمة (ZIP)"></a>
-  <a href="https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip"><img src="buttons/tutorial-ar.svg" width="244" alt="تنزيل · أدلة PDF · ١٠ لغات (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows.zip"><img src="buttons/windows-ar.svg" width="244" alt="تنزيل · Windows · برنامج التثبيت (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows-Portable.zip"><img src="buttons/portable-ar.svg" width="244" alt="تنزيل · نسخة محمولة · Windows · دون تثبيت (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Mac-Universal.zip"><img src="buttons/mac.svg" width="244" alt="تنزيل · Mac Universal · Intel + Apple silicon (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Linux.zip"><img src="buttons/linux.svg" width="244" alt="تنزيل · Linux · DEB + TAR.GZ (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Universal.zip"><img src="buttons/universal-ar.svg" width="244" alt="تنزيل · نسخة شاملة · كل الأنظمة (ZIP)"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip"><img src="buttons/tutorial-ar.svg" width="244" alt="تنزيل · أدلة PDF · ١٠ لغات (ZIP)"></a>
 </p>
+
+**التنزيلات لجميع الإصدارات**
+
+<p align="center" dir="ltr">
+  <a href="https://github.com/Fradiqueland/varland/releases"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/total?displayAssetName=false&amp;label=%CE%A3%20ZIP&amp;labelColor=132231&amp;color=bef264&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Σ ZIP"></a><br>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Windows.zip?displayAssetName=false&amp;label=Windows&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Windows"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Windows-Portable.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Windows-Portable.zip?displayAssetName=false&amp;label=Windows%20Portable&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Windows Portable"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Mac-Universal.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Mac-Universal.zip?displayAssetName=false&amp;label=Mac%20Universal&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Mac Universal"></a><br>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Linux.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Linux.zip?displayAssetName=false&amp;label=Linux&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Linux"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Universal.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Universal.zip?displayAssetName=false&amp;label=Universal&amp;labelColor=132231&amp;color=59dfac&amp;style=flat" alt="التنزيلات لجميع الإصدارات · Universal"></a>
+  <a href="https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip"><img src="https://img.shields.io/github/downloads/Fradiqueland/varland/VARland-Tutorial.zip?displayAssetName=false&amp;label=PDF&amp;labelColor=132231&amp;color=60d5ef&amp;style=flat" alt="التنزيلات لجميع الإصدارات · PDF"></a>
+</p>
+
+يحسب GitHub تنزيلات الملفات المرفقة بالإصدارات، بما فيها أدلة PDF. قد يستغرق تحديث العدّادات بضع دقائق.
 
 [VARland 2.13.0](https://github.com/Fradiqueland/varland/releases/tag/v2.13.0) · [SHA-256](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/SHA256SUMS.txt) · [جميع الإصدارات](https://github.com/Fradiqueland/varland/releases)
 
@@ -39,7 +53,7 @@
 - **Linux** — ثبّت حزمة Debian على Debian أو Ubuntu. في التوزيعات الأخرى فك ضغط أرشيف tar وشغّل `./VARland` من داخل المجلد.
 - **نسخة شاملة** — احتفظ بمشغّلات الأنظمة الثلاثة معًا على وحدة تخزين USB.
 
-**[أدلة PDF](https://raw.githubusercontent.com/Fradiqueland/varland/main/downloads/VARland-Tutorial.zip)** · العربية · `VARland-Tutorial-ar.pdf`
+**[أدلة PDF](https://github.com/Fradiqueland/varland/releases/latest/download/VARland-Tutorial.zip)** · العربية · `VARland-Tutorial-ar.pdf`
 
 </details>
 

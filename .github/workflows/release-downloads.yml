@@ -1,0 +1,61 @@
+name: Attach verified VARland downloads
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag (for example v2.13.0)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: varland-assets-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Fetch packages from the release tag and verify all six
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh api "repos/$GH_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/assets.json"
+          mkdir packages
+          cd packages
+          fetch() {
+            gh api "repos/$GH_REPO/contents/downloads/$1?ref=$TAG" -H "Accept: application/vnd.github.raw+json" > "$1"
+          }
+          fetch SHA256SUMS.txt
+          for name in Windows Windows-Portable Mac-Universal Linux Universal Tutorial; do
+            file="VARland-$name.zip"
+            fetch "$file"
+            hash=$(sha256sum "$file" | cut -d' ' -f1)
+            grep -Fx "$hash  $file" SHA256SUMS.txt
+            unzip -tq "$file"
+            if jq -e --arg f "$file" 'any(.assets[]; .name == $f)' "$RUNNER_TEMP/assets.json" >/dev/null; then
+              jq -e --arg f "$file" --arg digest "sha256:$hash" 'any(.assets[]; .name == $f and .digest == $digest and .state == "uploaded")' "$RUNNER_TEMP/assets.json"
+            else
+              echo "$file" >> "$RUNNER_TEMP/missing"
+            fi
+          done
+      - name: Upload missing ZIPs without resetting existing counters
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd packages
+          if [[ -f "$RUNNER_TEMP/missing" ]]; then
+            mapfile -t missing < "$RUNNER_TEMP/missing"
+            gh release upload "$TAG" "${missing[@]}"
+          fi
+          gh release view "$TAG" --json assets --jq '.assets[] | [.name,.size,.downloadCount] | @tsv'
